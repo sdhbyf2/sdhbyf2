@@ -11,8 +11,8 @@ I build AI-enabled business applications, Python/FastAPI backend services, and c
 
 ## Featured Open-Source Repositories
 
-### 1. [job-copilot-starter](https://github.com/sdhbyf2/job-copilot-starter)
-> Local-first, role-agnostic job application tracker & copilot for **any profession** — zero API keys required.
+### 1. [local-jobagent](https://github.com/sdhbyf2/local-jobagent)
+> Free, local-first job tracker for any profession: multi-board discovery, tailored PDF CVs (Playwright), SMTP email apply, response-rate Insights, follow-up drafts, and automatic Gmail/LinkedIn rejection IMAP sync.
 
 - Responsive **Applied Roles & Outcome Tracker** (desktop table → mobile cards)
 - Zero-dependency **Gmail IMAP outcome sync** (`Interview`, `Assessment`, `Offer`, `Interview Lost`, `Not Selected`, `Email Bounced`)
